@@ -3,7 +3,7 @@
     - Directions
     - Geocoding
     - Distance Matrix
-    - Maps JS Api
+    - Maps JS
 
 * Instructions for usage
     - First, you will need to create a Google API key with all of the permissions mentioned above.
