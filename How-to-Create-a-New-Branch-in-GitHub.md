@@ -7,9 +7,9 @@ $git clone http://githubclonelink
 $cd <new branch>(master) - this is the directory
 6. Initialize new branch if necessary
 $git init
-7. Check out the new branch you wish to create
+7. Check out the new branch you wish to create.
 $git checkout -b <new branch>
-8. Set new branch to track upstream
+8. Set new branch to track upstream.
 $git branch --set-upstream-to=origin/<branch>(master) <new branch>
 (this action prevents potential merge conflicts or errors such as: no tracking information available for this branch)
 
