@@ -11,5 +11,6 @@
     - Then you will need to create an environment variable to house the key value. 
     - Label the Variable with the name 'googleMapAPIKey' and the Value with your actual API key.
     - When you run your Spring Boot file with your Angular file, Angular will communicate with 
-      your Spring Boot app and will check your environment variables for your API key.
-    ``` public String getGoogleMAPKey() {} ```
+      your Spring Boot app and the method inside DistanceServiceImpl 
+      ``` public String getGoogleMAPKey() {} ```
+      will check your environment variables for your API key and return it.
