@@ -1,1 +1,1 @@
-Welcome to the rideshare-frontend wiki!!
+Welcome to the rideshare-frontend wiki!
