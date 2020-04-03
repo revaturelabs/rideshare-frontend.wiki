@@ -1,5 +1,5 @@
 + API Permissions:
-
+    - You will need to enable the following API through console.developers.google.com
     - Directions API
     - Geocoding API
     - Distance Matrix API
