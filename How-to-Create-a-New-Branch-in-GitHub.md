@@ -1,6 +1,6 @@
-1. Open the Windows command prompt.
-2. Change the current directory to the directory containing your local project.
-3. Open GitBash.
+1. Open the Windows command prompt to locate your project folder directory.
+2. Open GitBash.
+3. Change the current GitBash directory to the directory containing your local project.
 4. Clone the branch you wish to merge to(generally master)
 $git clone http://githubclonelink
 5. Change to new directory from cloned branch.
