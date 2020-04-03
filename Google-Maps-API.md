@@ -1,4 +1,4 @@
-+ All Required API Permissions
++ API Permissions:
 
     - Directions
     - Geocoding
