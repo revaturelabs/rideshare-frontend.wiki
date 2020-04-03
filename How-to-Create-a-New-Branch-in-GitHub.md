@@ -11,5 +11,6 @@ $git init
 8. Set new branch to track upstream.<br>
 $git branch --set-upstream-to=origin/branch(master) new branch <br>
 (this action prevents potential merge conflicts or errors such as: no tracking information available for this branch)
+9. You can now pull from cloned branch into new branch.
 
 Authored by Daniel Plummer 4-30-2020
