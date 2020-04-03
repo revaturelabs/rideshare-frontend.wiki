@@ -1,0 +1,1 @@
+The database is populated at startup of the application by the data.sql file.
