@@ -1,6 +1,5 @@
 + All Required API Permissions
-    [- All are enabled by default upon key creation]
-    [- Required are google geocoding API, and ___]
+
     - Directions
     - Geocoding
     - Distance Matrix
