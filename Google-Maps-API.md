@@ -12,3 +12,4 @@
     - Label the Variable with the name 'googleMapAPIKey' and the Value with your actual API key.
     - When you run your Spring Boot file with your Angular file, Angular will communicate with 
       your Spring Boot app and will check your environment variables for your API key.
+    ``` public String getGoogleMAPKey() {} ```
