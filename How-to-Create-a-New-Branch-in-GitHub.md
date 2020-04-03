@@ -9,6 +9,7 @@ $cd new branch(master) - this is the directory
 $git init
 7. Check out the new branch you wish to create. $git checkout -b new branch
 8. Set new branch to track upstream.
-$git branch --set-upstream-to=origin/branch(master) new branch (this action prevents potential merge conflicts or errors such as: no tracking information available for this branch)
+$git branch --set-upstream-to=origin/branch(master) new branch 
+(this action prevents potential merge conflicts or errors such as: no tracking information available for this branch)
 
 Authored by Daniel Plummer 4-30-2020
