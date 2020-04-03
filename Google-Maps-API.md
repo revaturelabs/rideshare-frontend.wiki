@@ -1,6 +1,10 @@
-* All Required API Permissions
-    -All are enabled by default upon key creation
-    -Required are google geocoding API, and ___
++ All Required API Permissions
+    [- All are enabled by default upon key creation]
+    [- Required are google geocoding API, and ___]
+    - Directions
+    - Geocoding
+    - Distance Matrix
+    - Maps JS Api
 
 * Instructions for usage
     - First, you will need to create a Google API key with all of the permissions mentioned above.
