@@ -1,9 +1,9 @@
 + API Permissions:
 
-    - Directions
-    - Geocoding
-    - Distance Matrix
-    - Maps JS
+    - Directions API
+    - Geocoding API
+    - Distance Matrix API
+    - Maps JS API
 
 + Instructions for usage
 
