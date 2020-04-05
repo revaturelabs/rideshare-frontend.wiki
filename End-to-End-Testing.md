@@ -1,6 +1,12 @@
 The protractor tests are in the e2e/test folder.
 
-Run "npm install -g protractor" to install protractor.
+Run "**npm install -g protractor**" to install protractor.
 
-The command to run the tests  is: protractor e2eTestsConf.js
+Start the Selenium Server using: 
+
+**webdriver-manager start**
+
+The command to run the tests  is: 
+
+**protractor e2eTestsConf.js**
 
