@@ -10,3 +10,7 @@ The command to run the tests  is:
 
 **protractor e2eTestsConf.js**
 
+In case of issues, you can get some information running:
+
+**webdriver-manager status**
+
